@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- feat(i18n): add French locale and remove the patch file [`#127`](https://github.com/atherdon/assemblya/pull/127)
 - ci(auto-rebase): label conflicts, fail on skipped conflicts, report failing checks [`#123`](https://github.com/atherdon/assemblya/pull/123)
 - fix(deps): update dependency @mdx-js/react to ^3.1.1 [`#108`](https://github.com/atherdon/assemblya/pull/108)
 - chore(deps): update react monorepo to ^19.3.0 [`#77`](https://github.com/atherdon/assemblya/pull/77)
@@ -120,6 +121,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Commits
 
+- feat(i18n): add French locale from assemblya-french-locale.patch [`42cb530`](https://github.com/atherdon/assemblya/commit/42cb53065456d2635917efd166691860c3b24d2d)
 - Create bikini.html [`9a75074`](https://github.com/atherdon/assemblya/commit/9a75074a15c223b602b7fb0741f130f18035b70d)
 - Add files via upload [`ae2085a`](https://github.com/atherdon/assemblya/commit/ae2085ae49e4322ce8079e21d9a25ec2f4eb7632)
 - chore(changelog): regenerate after merged pull request [`fba9e82`](https://github.com/atherdon/assemblya/commit/fba9e8286e4cf010c94fd53bfecf7c755234053c)
@@ -320,6 +322,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update index.tsx [`ba1e056`](https://github.com/atherdon/assemblya/commit/ba1e05664dfc0c960120435e234f06dfac0a62f2)
 - Delete docs/master-plan-v1.png [`8051c99`](https://github.com/atherdon/assemblya/commit/8051c99e69fbc1515488079a06c018180076cf2e)
 - Create babel.config.js [`6d8facd`](https://github.com/atherdon/assemblya/commit/6d8facdb165c05d01b2ffaedbd2c144e6e9eac45)
+- chore(changelog): regenerate after merged pull request [`54d53f3`](https://github.com/atherdon/assemblya/commit/54d53f350a47ba65b41818085cb24f13e8fe9ab7)
 - chore(changelog): regenerate after merged pull request [`54fa315`](https://github.com/atherdon/assemblya/commit/54fa315df80866f119d2fe3e46b719e5dd031b9b)
 - chore(changelog): regenerate after merged pull request [`16319b4`](https://github.com/atherdon/assemblya/commit/16319b49d0e70b1759031242a05f42b3f505e715)
 - chore(changelog): regenerate after merged pull request [`d903094`](https://github.com/atherdon/assemblya/commit/d903094a914ce920d8cc1679ca09038d77526bbe)
