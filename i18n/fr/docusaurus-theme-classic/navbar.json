@@ -1,0 +1,74 @@
+{
+  "title": {
+    "message": "AssemBLYA",
+    "description": "The title in the navbar"
+  },
+  "logo.alt": {
+    "message": "AssemBLYA Logo",
+    "description": "The alt text of navbar logo"
+  },
+  "item.label.Docs": {
+    "message": "Docs",
+    "description": "Navbar item with label Docs"
+  },
+  "item.label.Getting Started": {
+    "message": "Pour commencer",
+    "description": "Navbar item with label Getting Started"
+  },
+  "item.label.Roadmap": {
+    "message": "Feuille de route",
+    "description": "Navbar item with label Roadmap"
+  },
+  "item.label.Competitors": {
+    "message": "Concurrents",
+    "description": "Navbar item with label Competitors"
+  },
+  "item.label.Houdini": {
+    "message": "Houdini",
+    "description": "Navbar item with label Houdini"
+  },
+  "item.label.Pricing": {
+    "message": "Tarifs",
+    "description": "Navbar item with label Pricing"
+  },
+  "item.label.FAQ": {
+    "message": "FAQ",
+    "description": "Navbar item with label FAQ"
+  },
+  "item.label.Timeline": {
+    "message": "Chronologie",
+    "description": "Navbar item with label Timeline"
+  },
+  "item.label.About": {
+    "message": "À propos",
+    "description": "Navbar item with label About"
+  },
+  "item.label.GitHub": {
+    "message": "GitHub",
+    "description": "Navbar item with label GitHub"
+  },
+  "item.label.Instagram": {
+    "message": "Instagram",
+    "description": "Navbar item with label Instagram"
+  },
+  "item.label.Facebook": {
+    "message": "Facebook",
+    "description": "Navbar item with label Facebook"
+  },
+  "item.label.LinkedIn": {
+    "message": "LinkedIn",
+    "description": "Navbar item with label LinkedIn"
+  },
+  "item.label.TikTok": {
+    "message": "TikTok",
+    "description": "Navbar item with label TikTok"
+  },
+  "item.label.Support": {
+    "message": "Support",
+    "description": "Navbar item with label Support"
+  },
+  "item.label.Email": {
+    "message": "Email",
+    "description": "Navbar item with label Email"
+  }
+}

@@ -22,7 +22,8 @@
     "ci": "npm run build",
     "docs:uk": "npm start -- --locale uk",
     "generate:docs-index": "node ./scripts/generate-docs-index.mjs",
-    "check:build-images": "node scripts/check-build-images.mjs"
+    "check:build-images": "node scripts/check-build-images.mjs",
+    "docs:fr": "npm start -- --locale fr"
   },
   "dependencies": {
     "@docusaurus/core": "^3.10.2",

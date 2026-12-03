@@ -1,0 +1,79 @@
+[
+  {
+    "id": "member-1",
+    "name": "Git",
+    "role": "Firestarter",
+    "initials": "AT",
+    "image": "img/about-us/Git.jpg"
+  },
+  {
+    "id": "member-2",
+    "name": "Lost Gravity",
+    "role": "Crazy Social Media",
+    "initials": "OL",
+    "image": "img/about-us/OL.jpg"
+  },
+  {
+    "id": "member-3",
+    "name": "Mr.Owl",
+    "role": "Engineering and Sales",
+    "initials": "N3",
+    "image": "img/about-us/OWL.jpg"
+  },
+  {
+    "id": "member-4",
+    "name": "Vit",
+    "role": "3D design, Adviser",
+    "initials": "N4",
+    "image": "img/about-us/archer.png"
+  },
+  {
+    "id": "member-5",
+    "name": "Vita",
+    "role": "Supply, Logistics, Communication",
+    "initials": "N5",
+    "image": "img/about-us/girl2.png"
+  },
+  {
+    "id": "member-6",
+    "name": "Oksana",
+    "role": "Finances",
+    "initials": "OT",
+    "image": "img/about-us/girl3.png"
+  },
+  {
+    "id": "member-7",
+    "name": "Mr.Physicist",
+    "role": "Firmware & electronics",
+    "initials": "N7",
+    "image": "img/about-us/physicist.png"
+  },
+  {
+    "id": "member-8",
+    "name": "T",
+    "role": "Partnerships in Europe",
+    "initials": "T",
+    "image": "img/about-us/plague-doc1.png"
+  },
+  {
+    "id": "member-9",
+    "name": "Vad",
+    "role": "Operations",
+    "initials": "N9",
+    "image": "img/about-us/rogach.png"
+  },
+  {
+    "id": "member-10",
+    "name": "Lighthouse",
+    "role": "Operations",
+    "initials": "N10",
+    "image": "img/about-us/trident.png"
+  },
+  {
+    "id": "member-11",
+    "name": "Name",
+    "role": "Operations",
+    "initials": "N10",
+    "image": "img/about-us/reaper-girl.png"
+  }
+]

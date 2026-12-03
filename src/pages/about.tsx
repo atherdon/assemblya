@@ -5,6 +5,7 @@ import Layout from '@theme/Layout';
 
 import teamEn from '../data/team.en.json';
 import teamUk from '../data/team.uk.json';
+import teamFr from '../data/team.fr.json';
 
 import styles from './about.module.css';
 import type { JSX } from 'react';
@@ -42,7 +43,12 @@ function MemberPortrait({ member }: { member: TeamMember }): JSX.Element {
 
 function About(): JSX.Element {
   const { i18n } = useDocusaurusContext();
-  const members: TeamMember[] = i18n.currentLocale === 'uk' ? teamUk : teamEn;
+  const members: TeamMember[] =
+    i18n.currentLocale === 'uk'
+      ? teamUk
+      : i18n.currentLocale === 'fr'
+        ? teamFr
+        : teamEn;
 
   return (
     <Layout

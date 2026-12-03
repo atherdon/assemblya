@@ -4,7 +4,7 @@
 
 > **Fork note:** This is the [LLazyEmail/assemblya](https://github.com/LLazyEmail/assemblya) working fork of [atherdon/assemblya](https://github.com/atherdon/assemblya). Upstream is the original docs site; this fork is where modernization, CI, and EN/UK sync work happens.
 
-Docusaurus documentation site for AssemBLYA (EN + UK).
+Docusaurus documentation site for AssemBLYA (EN + UK + FR).
 
 ## Requirements
 
@@ -17,6 +17,7 @@ Docusaurus documentation site for AssemBLYA (EN + UK).
 npm ci
 npm start          # English
 npm run docs:uk    # Ukrainian locale
+npm run docs:fr    # French locale
 npm run build
 npm run typecheck
 npm run format:check
