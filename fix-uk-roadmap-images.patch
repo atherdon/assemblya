@@ -1,0 +1,16 @@
+diff --git a/i18n/uk/docusaurus-plugin-content-docs/current/specifications/roadmap.md b/i18n/uk/docusaurus-plugin-content-docs/current/specifications/roadmap.md
+index 044424f..73a1c2e 100644
+--- a/i18n/uk/docusaurus-plugin-content-docs/current/specifications/roadmap.md
++++ b/i18n/uk/docusaurus-plugin-content-docs/current/specifications/roadmap.md
+@@ -9,9 +9,9 @@ sidebar_position: 1
+ 
+ ## Генеральний план
+ 
+-![План AssemBLYA](https://raw.githubusercontent.com/atherdon/assemblya/main/static/img/master-plan.png)
++![План AssemBLYA](/img/plan/MainPlan.jpg)
+ 
+-![План ітерацій](https://raw.githubusercontent.com/atherdon/assemblya/main/static/img/Itterations-Plan.png)
++![План ітерацій](/img/plan/ItterationsPlan.jpg)
+ 
+ ## Типи систем скидання
+ 
