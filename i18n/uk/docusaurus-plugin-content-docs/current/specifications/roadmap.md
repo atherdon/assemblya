@@ -9,9 +9,9 @@ sidebar_position: 1
 
 ## Генеральний план
 
-![План AssemBLYA](https://raw.githubusercontent.com/atherdon/assemblya/main/static/img/master-plan.png)
+![План AssemBLYA](/img/plan/MainPlan.jpg)
 
-![План ітерацій](https://raw.githubusercontent.com/atherdon/assemblya/main/static/img/Itterations-Plan.png)
+![План ітерацій](/img/plan/ItterationsPlan.jpg)
 
 ## Типи систем скидання
 
