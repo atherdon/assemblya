@@ -1,0 +1,1428 @@
+diff --git a/docusaurus.config.js b/docusaurus.config.js
+index 2ca6e17..158ee58 100644
+--- a/docusaurus.config.js
++++ b/docusaurus.config.js
+@@ -34,7 +34,7 @@ const config = {
+ 
+   i18n: {
+     defaultLocale: 'en',
+-    locales: ['en', 'uk'],
++    locales: ['en', 'uk', 'fr'],
+     localeConfigs: {
+       en: {
+         label: 'English',
+@@ -44,6 +44,10 @@ const config = {
+         label: 'Українська',
+         htmlLang: 'uk',
+       },
++      fr: {
++        label: 'Français',
++        htmlLang: 'fr',
++      },
+     },
+   },
+ 
+@@ -54,7 +58,7 @@ const config = {
+       {
+         hashed: true,
+         // lunr language packs: English only; Ukrainian docs still index as text
+-        language: ['en'],
++        language: ['en', 'fr'],
+         indexDocs: true,
+         indexBlog: false,
+         indexPages: true,
+diff --git a/i18n/fr/code.json b/i18n/fr/code.json
+new file mode 100644
+index 0000000..5a1d216
+--- /dev/null
++++ b/i18n/fr/code.json
+@@ -0,0 +1,613 @@
++{
++  "about.meta.title": {
++    "message": "À propos de nous"
++  },
++  "about.meta.description": {
++    "message": "Rencontrez l'équipe AssemBLYA — des ingénieurs dirigés par des vétérans qui construisent des systèmes de largage modulaires."
++  },
++  "about.title": {
++    "message": "À propos de nous"
++  },
++  "about.lede": {
++    "message": "Une équipe d'ingénierie dirigée par des vétérans qui construit des systèmes de livraison de charges utiles modulaires pour les unités qui ont besoin d'équipements de largage plus simples, fiables et abordables."
++  },
++  "about.team.eyebrow": {
++    "message": "Notre équipe"
++  },
++  "about.team.title": {
++    "message": "L'équipe derrière les systèmes"
++  },
++  "about.team.lede": {
++    "message": "Les noms et portraits sont des espaces réservés pour le moment — remplacez-les dans le JSON de l'équipe lorsque vous êtes prêt."
++  },
++  "faq.meta.title": {
++    "message": "FAQ"
++  },
++  "faq.meta.description": {
++    "message": "Questions fréquemment posées sur les systèmes de largage AssemBLYA."
++  },
++  "faq.title": {
++    "message": "FAQ"
++  },
++  "faq.lede": {
++    "message": "Questions et réponses courantes. Texte d'espace réservé pour le moment."
++  },
++  "home.explore.mission.title": {
++    "message": "Mission"
++  },
++  "home.explore.mission.desc": {
++    "message": "Pourquoi AssemBLYA existe, comment nous travaillons et ce pour quoi nous optimisons."
++  },
++  "home.explore.roadmap.title": {
++    "message": "Feuille de route"
++  },
++  "home.explore.roadmap.desc": {
++    "message": "Types de largage, objectifs de coût et prochains jalons de production."
++  },
++  "home.explore.competitors.title": {
++    "message": "Concurrents"
++  },
++  "home.explore.competitors.desc": {
++    "message": "Analyses et références de terrain de Steel Hornets, Nayavu et plus."
++  },
++  "home.explore.houdini.title": {
++    "message": "Houdini"
++  },
++  "home.explore.houdini.desc": {
++    "message": "Documentation, images et notes associées au largage Garry Houdini."
++  },
++  "home.principle.simpler.title": {
++    "message": "Plus simple"
++  },
++  "home.principle.simpler.text": {
++    "message": "Moins de pièces, assemblage plus clair, réparation sur le terrain plus rapide."
++  },
++  "home.principle.reliable.title": {
++    "message": "Plus fiable"
++  },
++  "home.principle.reliable.text": {
++    "message": "Chaque génération devrait tomber en panne moins souvent et durer plus longtemps."
++  },
++  "home.principle.make.title": {
++    "message": "Plus facile à fabriquer"
++  },
++  "home.principle.make.text": {
++    "message": "Conçu pour une production à l'échelle, pas pour des constructions uniques."
++  },
++  "home.principle.affordable.title": {
++    "message": "Plus abordable"
++  },
++  "home.principle.affordable.text": {
++    "message": "Le coût diminue à mesure que la plateforme s'améliore — pas l'inverse."
++  },
++  "home.platform.one.title": {
++    "message": "Une plateforme modulaire"
++  },
++  "home.platform.one.text": {
++    "message": "Remplacer de nombreux systèmes de largage spécialisés par une architecture partagée montée sous le ventre."
++  },
++  "home.platform.missions.title": {
++    "message": "Missions multiples"
++  },
++  "home.platform.missions.text": {
++    "message": "Des présents de 1–2,5 kg aux largages doubles, systèmes de gel et packages d'infanterie."
++  },
++  "home.platform.bulk.title": {
++    "message": "En vrac pour les unités"
++  },
++  "home.platform.bulk.text": {
++    "message": "Conçu pour les organisations et les partenaires — production standardisée, pas des kits de détail."
++  },
++  "home.meta.title": {
++    "message": "Plateforme modulaire de livraison de charges utiles"
++  },
++  "home.meta.description": {
++    "message": "AssemBLYA est une plateforme modulaire de livraison de charges utiles dirigée par des vétérans — plus simple, plus fiable et plus abordable à chaque génération."
++  },
++  "home.hero.aria": {
++    "message": "Introduction à AssemBLYA"
++  },
++  "home.hero.imageAlt": {
++    "message": "Système de largage AssemBLYA monté sous une plateforme FPV"
++  },
++  "home.hero.cta.overview": {
++    "message": "Lire l'aperçu"
++  },
++  "home.hero.cta.roadmap": {
++    "message": "Voir la feuille de route"
++  },
++  "home.mission.eyebrow": {
++    "message": "Pourquoi nous construisons"
++  },
++  "home.mission.title": {
++    "message": "Un meilleur équipement sauve des vies et augmente l'efficacité."
++  },
++  "home.mission.body": {
++    "message": "AssemBLYA n'est pas une machine à marges. C'est un écosystème modulaire destiné aux unités et partenaires qui ont besoin de systèmes de largage fiables qu'ils peuvent fabriquer, réparer et mettre à l'échelle."
++  },
++  "home.mission.cta": {
++    "message": "Mission complète"
++  },
++  "home.mission.imageAlt": {
++    "message": "Vue conceptuelle de la plateforme modulaire de charges utiles AssemBLYA"
++  },
++  "home.explore.eyebrow": {
++    "message": "Commencer à explorer"
++  },
++  "home.explore.title": {
++    "message": "Documentation conçue pour les constructeurs"
++  },
++  "home.explore.body": {
++    "message": "Plongez directement dans le contexte de la mission, la feuille de route, les références concurrentielles ou les notes matérielles."
++  },
++  "home.principles.eyebrow": {
++    "message": "Principes"
++  },
++  "home.principles.title": {
++    "message": "Chaque nouvelle version devrait être"
++  },
++  "home.platform.eyebrow": {
++    "message": "Plateforme"
++  },
++  "home.platform.title": {
++    "message": "Construit comme un écosystème, pas un largage unique"
++  },
++  "home.platform.body": {
++    "message": "Architecture partagée sous le ventre du drone. Capteurs, servos et pièces 3D qui peuvent évoluer en de nombreuses configurations de charges utiles."
++  },
++  "home.closing.title": {
++    "message": "Prêt à vous lancer ?"
++  },
++  "home.closing.body": {
++    "message": "Commencez par l'aperçu, ou passez à l'ukrainien ou au français via le menu des langues dans la barre de navigation."
++  },
++  "home.closing.cta.start": {
++    "message": "Pour commencer"
++  },
++  "home.closing.cta.uk": {
++    "message": "En français"
++  },
++  "pricing.plan10.name": {
++    "message": "10 Drop Systems"
++  },
++  "pricing.plan10.quantity": {
++    "message": "Buy 10 drop systems"
++  },
++  "pricing.plan10.price": {
++    "message": "3000 UAH"
++  },
++  "pricing.plan10.note": {
++    "message": "per item"
++  },
++  "pricing.feature1": {
++    "message": "feature1"
++  },
++  "pricing.feature2": {
++    "message": "feature2"
++  },
++  "pricing.feature3": {
++    "message": "feature3"
++  },
++  "pricing.cta.order": {
++    "message": "Order"
++  },
++  "pricing.plan20.name": {
++    "message": "20 Drop Systems"
++  },
++  "pricing.plan20.quantity": {
++    "message": "Order 20 drop systems"
++  },
++  "pricing.plan20.price": {
++    "message": "2000 UAH"
++  },
++  "pricing.plan20.note": {
++    "message": "per item"
++  },
++  "pricing.feature4": {
++    "message": "feature4"
++  },
++  "pricing.planUnlimited.name": {
++    "message": "Unlimited Plan"
++  },
++  "pricing.planUnlimited.quantity": {
++    "message": "30 and more drop systems"
++  },
++  "pricing.planUnlimited.price": {
++    "message": "Custom"
++  },
++  "pricing.planUnlimited.note": {
++    "message": "volume pricing"
++  },
++  "pricing.feature5": {
++    "message": "feature5"
++  },
++  "pricing.cta.contact": {
++    "message": "Contact us"
++  },
++  "pricing.meta.title": {
++    "message": "Pricing"
++  },
++  "pricing.meta.description": {
++    "message": "AssemBLYA drop system pricing — packs of 10, 20, or 30+ units."
++  },
++  "pricing.title": {
++    "message": "Pricing"
++  },
++  "pricing.lede": {
++    "message": "Choose a pack size for drop systems. Features are placeholders for now."
++  },
++  "timeline.meta.title": {
++    "message": "Chronologie"
++  },
++  "timeline.meta.description": {
++    "message": "Chronologie AssemBLYA — jalons et historique du projet."
++  },
++  "timeline.title": {
++    "message": "Chronologie"
++  },
++  "timeline.lede": {
++    "message": "Jalons du projet par année. Contenu d'espace réservé pour le moment."
++  },
++  "theme.ErrorPageContent.title": {
++    "message": "Cette page a planté.",
++    "description": "The title of the fallback page when the page crashed"
++  },
++  "theme.BackToTopButton.buttonAriaLabel": {
++    "message": "Retour au début de la page",
++    "description": "The ARIA label for the back to top button"
++  },
++  "theme.blog.archive.title": {
++    "message": "Archive",
++    "description": "The page & hero title of the blog archive page"
++  },
++  "theme.blog.archive.description": {
++    "message": "Archive",
++    "description": "The page & hero description of the blog archive page"
++  },
++  "theme.blog.paginator.navAriaLabel": {
++    "message": "Pagination de la liste des articles du blog",
++    "description": "The ARIA label for the blog pagination"
++  },
++  "theme.blog.paginator.newerEntries": {
++    "message": "Nouvelles entrées",
++    "description": "The label used to navigate to the newer blog posts page (previous page)"
++  },
++  "theme.blog.paginator.olderEntries": {
++    "message": "Anciennes entrées",
++    "description": "The label used to navigate to the older blog posts page (next page)"
++  },
++  "theme.blog.post.paginator.navAriaLabel": {
++    "message": "Pagination des articles du blog",
++    "description": "The ARIA label for the blog posts pagination"
++  },
++  "theme.blog.post.paginator.newerPost": {
++    "message": "Article plus récent",
++    "description": "The blog post button label to navigate to the newer/previous post"
++  },
++  "theme.blog.post.paginator.olderPost": {
++    "message": "Article plus ancien",
++    "description": "The blog post button label to navigate to the older/next post"
++  },
++  "theme.tags.tagsPageLink": {
++    "message": "Voir tous les tags",
++    "description": "The label of the link targeting the tag list page"
++  },
++  "theme.colorToggle.ariaLabel.mode.system": {
++    "message": "system mode",
++    "description": "The name for the system color mode"
++  },
++  "theme.colorToggle.ariaLabel.mode.light": {
++    "message": "mode clair",
++    "description": "The name for the light color mode"
++  },
++  "theme.colorToggle.ariaLabel.mode.dark": {
++    "message": "mode sombre",
++    "description": "The name for the dark color mode"
++  },
++  "theme.colorToggle.ariaLabel": {
++    "message": "Basculer entre le mode sombre et clair (actuellement {mode})",
++    "description": "The ARIA label for the color mode toggle"
++  },
++  "theme.docs.breadcrumbs.navAriaLabel": {
++    "message": "Fil d'Ariane",
++    "description": "The ARIA label for the breadcrumbs"
++  },
++  "theme.docs.paginator.navAriaLabel": {
++    "message": "Pages de documentation",
++    "description": "The ARIA label for the docs pagination"
++  },
++  "theme.docs.paginator.previous": {
++    "message": "Précédent",
++    "description": "The label used to navigate to the previous doc"
++  },
++  "theme.docs.paginator.next": {
++    "message": "Suivant",
++    "description": "The label used to navigate to the next doc"
++  },
++  "theme.docs.tagDocListPageTitle.nDocsTagged": {
++    "message": "Un document tagué|{count} documents tagués",
++    "description": "Pluralized label for \"{count} docs tagged\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
++  },
++  "theme.docs.tagDocListPageTitle": {
++    "message": "{nDocsTagged} avec \"{tagName}\"",
++    "description": "The title of the page for a docs tag"
++  },
++  "theme.docs.versionBadge.label": {
++    "message": "Version: {versionLabel}"
++  },
++  "theme.docs.versions.unreleasedVersionLabel": {
++    "message": "Ceci est la documentation de la prochaine version {versionLabel} de {siteTitle}.",
++    "description": "The label used to tell the user that he's browsing an unreleased doc version"
++  },
++  "theme.docs.versions.unmaintainedVersionLabel": {
++    "message": "Ceci est la documentation de {siteTitle} {versionLabel}, qui n'est plus activement maintenue.",
++    "description": "The label used to tell the user that he's browsing an unmaintained doc version"
++  },
++  "theme.docs.versions.latestVersionSuggestionLabel": {
++    "message": "Pour une documentation à jour, consultez la {latestVersionLink} ({versionLabel}).",
++    "description": "The label used to tell the user to check the latest version"
++  },
++  "theme.docs.versions.latestVersionLinkLabel": {
++    "message": "dernière version",
++    "description": "The label used for the latest version suggestion link label"
++  },
++  "theme.common.editThisPage": {
++    "message": "Éditer cette page",
++    "description": "The link label to edit the current page"
++  },
++  "theme.common.headingLinkTitle": {
++    "message": "Lien direct vers {heading}",
++    "description": "Title for link to heading"
++  },
++  "theme.lastUpdated.atDate": {
++    "message": " le {date}",
++    "description": "The words used to describe on which date a page has been last updated"
++  },
++  "theme.lastUpdated.byUser": {
++    "message": " par {user}",
++    "description": "The words used to describe by who the page has been last updated"
++  },
++  "theme.lastUpdated.lastUpdatedAtBy": {
++    "message": "Dernière mise à jour{atDate}{byUser}",
++    "description": "The sentence used to display when a page has been last updated, and by who"
++  },
++  "theme.navbar.mobileVersionsDropdown.label": {
++    "message": "Versions",
++    "description": "The label for the navbar versions dropdown on mobile view"
++  },
++  "theme.NotFound.title": {
++    "message": "Page introuvable",
++    "description": "The title of the 404 page"
++  },
++  "theme.tags.tagsListLabel": {
++    "message": "Tags :",
++    "description": "The label alongside a tag list"
++  },
++  "theme.admonition.caution": {
++    "message": "attention",
++    "description": "The default label used for the Caution admonition (:::caution)"
++  },
++  "theme.admonition.danger": {
++    "message": "danger",
++    "description": "The default label used for the Danger admonition (:::danger)"
++  },
++  "theme.admonition.info": {
++    "message": "info",
++    "description": "The default label used for the Info admonition (:::info)"
++  },
++  "theme.admonition.note": {
++    "message": "remarque",
++    "description": "The default label used for the Note admonition (:::note)"
++  },
++  "theme.admonition.tip": {
++    "message": "astuce",
++    "description": "The default label used for the Tip admonition (:::tip)"
++  },
++  "theme.admonition.warning": {
++    "message": "attention",
++    "description": "The default label used for the Warning admonition (:::warning)"
++  },
++  "theme.AnnouncementBar.closeButtonAriaLabel": {
++    "message": "Fermer",
++    "description": "The ARIA label for close button of announcement bar"
++  },
++  "theme.blog.sidebar.navAriaLabel": {
++    "message": "Navigation article de blog récent",
++    "description": "The ARIA label for recent posts in the blog sidebar"
++  },
++  "theme.DocSidebarItem.expandCategoryAriaLabel": {
++    "message": "Développer la catégorie '{label}' de la barre latérale",
++    "description": "The ARIA label to expand the sidebar category"
++  },
++  "theme.DocSidebarItem.collapseCategoryAriaLabel": {
++    "message": "Réduire la catégorie '{label}' de la barre latérale",
++    "description": "The ARIA label to collapse the sidebar category"
++  },
++  "theme.IconExternalLink.ariaLabel": {
++    "message": "(opens in new tab)",
++    "description": "The ARIA label for the external link icon"
++  },
++  "theme.NavBar.navAriaLabel": {
++    "message": "Main",
++    "description": "The ARIA label for the main navigation"
++  },
++  "theme.navbar.mobileLanguageDropdown.label": {
++    "message": "Langues",
++    "description": "The label for the mobile language switcher dropdown"
++  },
++  "theme.NotFound.p1": {
++    "message": "Nous n'avons pas trouvé ce que vous recherchez.",
++    "description": "The first paragraph of the 404 page"
++  },
++  "theme.NotFound.p2": {
++    "message": "Veuillez contacter le propriétaire du site qui vous a lié à l'URL d'origine et leur faire savoir que leur lien est cassé.",
++    "description": "The 2nd paragraph of the 404 page"
++  },
++  "theme.TOCCollapsible.toggleButtonLabel": {
++    "message": "Sur cette page",
++    "description": "The label used by the button on the collapsible TOC component"
++  },
++  "theme.blog.post.readMore": {
++    "message": "Lire plus",
++    "description": "The label used in blog post item excerpts to link to full blog posts"
++  },
++  "theme.blog.post.readMoreLabel": {
++    "message": "En savoir plus sur {title}",
++    "description": "The ARIA label for the link to full blog posts from excerpts"
++  },
++  "theme.blog.post.readingTime.plurals": {
++    "message": "Une minute de lecture|{readingTime} minutes de lecture",
++    "description": "Pluralized label for \"{readingTime} min read\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
++  },
++  "theme.CodeBlock.copy": {
++    "message": "Copier",
++    "description": "The copy button label on code blocks"
++  },
++  "theme.CodeBlock.copied": {
++    "message": "Copié",
++    "description": "The copied button label on code blocks"
++  },
++  "theme.CodeBlock.copyButtonAriaLabel": {
++    "message": "Copier le code",
++    "description": "The ARIA label for copy code blocks button"
++  },
++  "theme.CodeBlock.wordWrapToggle": {
++    "message": "Activer/désactiver le retour à la ligne",
++    "description": "The title attribute for toggle word wrapping button of code block lines"
++  },
++  "theme.docs.breadcrumbs.home": {
++    "message": "Page d'accueil",
++    "description": "The ARIA label for the home page in the breadcrumbs"
++  },
++  "theme.docs.sidebar.collapseButtonTitle": {
++    "message": "Réduire le menu latéral",
++    "description": "The title attribute for collapse button of doc sidebar"
++  },
++  "theme.docs.sidebar.collapseButtonAriaLabel": {
++    "message": "Réduire le menu latéral",
++    "description": "The title attribute for collapse button of doc sidebar"
++  },
++  "theme.docs.sidebar.navAriaLabel": {
++    "message": "Docs sidebar",
++    "description": "The ARIA label for the sidebar navigation"
++  },
++  "theme.docs.sidebar.closeSidebarButtonAriaLabel": {
++    "message": "Fermer la barre de navigation",
++    "description": "The ARIA label for close button of mobile sidebar"
++  },
++  "theme.navbar.mobileSidebarSecondaryMenu.backButtonLabel": {
++    "message": "← Retour au menu principal",
++    "description": "The label of the back button to return to main menu, inside the mobile navbar sidebar secondary menu (notably used to display the docs sidebar)"
++  },
++  "theme.docs.sidebar.toggleSidebarButtonAriaLabel": {
++    "message": "Ouvrir/fermer la barre de navigation",
++    "description": "The ARIA label for hamburger menu button of mobile navigation"
++  },
++  "theme.navbar.mobileDropdown.collapseButton.expandAriaLabel": {
++    "message": "Expand the dropdown",
++    "description": "The ARIA label of the button to expand the mobile dropdown navbar item"
++  },
++  "theme.navbar.mobileDropdown.collapseButton.collapseAriaLabel": {
++    "message": "Collapse the dropdown",
++    "description": "The ARIA label of the button to collapse the mobile dropdown navbar item"
++  },
++  "theme.docs.sidebar.expandButtonTitle": {
++    "message": "Déplier le menu latéral",
++    "description": "The ARIA label and title attribute for expand button of doc sidebar"
++  },
++  "theme.docs.sidebar.expandButtonAriaLabel": {
++    "message": "Déplier le menu latéral",
++    "description": "The ARIA label and title attribute for expand button of doc sidebar"
++  },
++  "theme.SearchBar.noResultsText": {
++    "message": "No results"
++  },
++  "theme.SearchBar.seeAllOutsideContext": {
++    "message": "See all results outside \"{context}\""
++  },
++  "theme.SearchBar.searchInContext": {
++    "message": "See all results within \"{context}\""
++  },
++  "theme.SearchBar.seeAll": {
++    "message": "See all results"
++  },
++  "theme.SearchBar.label": {
++    "message": "Search",
++    "description": "The ARIA label and placeholder for search button"
++  },
++  "theme.SearchPage.existingResultsTitle": {
++    "message": "Search results for \"{query}\"",
++    "description": "The search page title for non-empty query"
++  },
++  "theme.SearchPage.emptyResultsTitle": {
++    "message": "Search the documentation",
++    "description": "The search page title for empty query"
++  },
++  "theme.SearchPage.searchContext.everywhere": {
++    "message": "Everywhere"
++  },
++  "theme.SearchPage.documentsFound.plurals": {
++    "message": "1 document found|{count} documents found",
++    "description": "Pluralized label for \"{count} documents found\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
++  },
++  "theme.SearchPage.noResultsText": {
++    "message": "No documents were found",
++    "description": "The paragraph for empty search result"
++  },
++  "theme.blog.post.plurals": {
++    "message": "Un article|{count} articles",
++    "description": "Pluralized label for \"{count} posts\". Use as much plural forms (separated by \"|\") as your language support (see https://www.unicode.org/cldr/cldr-aux/charts/34/supplemental/language_plural_rules.html)"
++  },
++  "theme.blog.tagTitle": {
++    "message": "{nPosts} tagués avec « {tagName} »",
++    "description": "The title of the page for a blog tag"
++  },
++  "theme.blog.author.pageTitle": {
++    "message": "{authorName} - {nPosts}",
++    "description": "The title of the page for a blog author"
++  },
++  "theme.blog.authorsList.pageTitle": {
++    "message": "Authors",
++    "description": "The title of the authors page"
++  },
++  "theme.blog.authorsList.viewAll": {
++    "message": "View All Authors",
++    "description": "The label of the link targeting the blog authors page"
++  },
++  "theme.blog.author.noPosts": {
++    "message": "This author has not written any posts yet.",
++    "description": "The text for authors with 0 blog post"
++  },
++  "theme.contentVisibility.unlistedBanner.title": {
++    "message": "Page non répertoriée",
++    "description": "The unlisted content banner title"
++  },
++  "theme.contentVisibility.unlistedBanner.message": {
++    "message": "Cette page n'est pas répertoriée. Les moteurs de recherche ne l'indexeront pas, et seuls les utilisateurs ayant un lien direct peuvent y accéder.",
++    "description": "The unlisted content banner message"
++  },
++  "theme.contentVisibility.draftBanner.title": {
++    "message": "Draft page",
++    "description": "The draft content banner title"
++  },
++  "theme.contentVisibility.draftBanner.message": {
++    "message": "This page is a draft. It will only be visible in dev and be excluded from the production build.",
++    "description": "The draft content banner message"
++  },
++  "theme.docs.DocCard.categoryDescription.plurals": {
++    "message": "1 élément|{count} éléments",
++    "description": "The default description for a category card in the generated index about how many items this category includes"
++  },
++  "theme.ErrorPageContent.tryAgain": {
++    "message": "Réessayer",
++    "description": "The label of the button to try again rendering when the React error boundary captures an error"
++  },
++  "theme.common.skipToMainContent": {
++    "message": "Aller au contenu principal",
++    "description": "The skip to content label used for accessibility, allowing to rapidly navigate to main content with keyboard tab/enter navigation"
++  },
++  "theme.tags.tagsPageTitle": {
++    "message": "Tags",
++    "description": "The title of the tag list page"
++  }
++}
+\ No newline at end of file
+diff --git a/i18n/fr/docusaurus-plugin-content-docs/current.json b/i18n/fr/docusaurus-plugin-content-docs/current.json
+new file mode 100644
+index 0000000..fcbbbef
+--- /dev/null
++++ b/i18n/fr/docusaurus-plugin-content-docs/current.json
+@@ -0,0 +1,94 @@
++{
++  "version.label": {
++    "message": "Next",
++    "description": "The label for version current"
++  },
++  "sidebar.docsSidebar.category.Getting Started": {
++    "message": "Pour commencer",
++    "description": "The label for category 'Getting Started' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Getting Started.link.generated-index.title": {
++    "message": "Pour commencer",
++    "description": "The generated-index page title for category 'Getting Started' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Getting Started.link.generated-index.description": {
++    "message": "Commencez ici : aperçu, mission et orientation pour AssemBLYA.",
++    "description": "The generated-index page description for category 'Getting Started' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Specifications": {
++    "message": "Spécifications",
++    "description": "The label for category 'Specifications' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Specifications.link.generated-index.title": {
++    "message": "Spécifications",
++    "description": "The generated-index page title for category 'Specifications' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Specifications.link.generated-index.description": {
++    "message": "Feuille de route, systèmes et références 3D pour la plateforme AssemBLYA.",
++    "description": "The generated-index page description for category 'Specifications' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Systems": {
++    "message": "Systèmes",
++    "description": "The label for category 'Systems' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Systems.link.generated-index.title": {
++    "message": "Systèmes",
++    "description": "The generated-index page title for category 'Systems' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Systems.link.generated-index.description": {
++    "message": "Systèmes produits et prototypes sous AssemBLYA.",
++    "description": "The generated-index page description for category 'Systems' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.User Guide": {
++    "message": "Guide utilisateur",
++    "description": "The label for category 'User Guide' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.User Guide.link.generated-index.title": {
++    "message": "Guide utilisateur",
++    "description": "The generated-index page title for category 'User Guide' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.User Guide.link.generated-index.description": {
++    "message": "Commandes, communication et notes de travail pratiques.",
++    "description": "The generated-index page description for category 'User Guide' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Development": {
++    "message": "Développement",
++    "description": "The label for category 'Development' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Development.link.generated-index.title": {
++    "message": "Développement",
++    "description": "The generated-index page title for category 'Development' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Development.link.generated-index.description": {
++    "message": "Recherche, analyses de concurrents et notes de développement.",
++    "description": "The generated-index page description for category 'Development' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Competitors": {
++    "message": "Concurrents",
++    "description": "The label for category 'Competitors' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Competitors.link.generated-index.title": {
++    "message": "Concurrents",
++    "description": "The generated-index page title for category 'Competitors' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Competitors.link.generated-index.description": {
++    "message": "Systèmes de terrain et analyses utilisés comme références.",
++    "description": "The generated-index page description for category 'Competitors' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Steel Hornets": {
++    "message": "Steel Hornets",
++    "description": "The label for category 'Steel Hornets' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Model 111": {
++    "message": "Modèle 111",
++    "description": "The label for category 'Model 111' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Model 222": {
++    "message": "Modèle 222",
++    "description": "The label for category 'Model 222' in sidebar 'docsSidebar'"
++  },
++  "sidebar.docsSidebar.category.Nayavu": {
++    "message": "Nayavu",
++    "description": "The label for category 'Nayavu' in sidebar 'docsSidebar'"
++  }
++}
+\ No newline at end of file
+diff --git a/i18n/fr/docusaurus-plugin-content-docs/current/getting-started/intro.md b/i18n/fr/docusaurus-plugin-content-docs/current/getting-started/intro.md
+new file mode 100644
+index 0000000..9c41b09
+--- /dev/null
++++ b/i18n/fr/docusaurus-plugin-content-docs/current/getting-started/intro.md
+@@ -0,0 +1,16 @@
++---
++sidebar_position: 1
++title: Pour commencer
++sidebar_label: Pour commencer
++---
++
++# Pour commencer
++
++Documentation AssemBLYA pour la plateforme modulaire de livraison de charges utiles.
++
++1. Lisez l'[Aperçu](./overview.md) pour une orientation courte
++2. Continuez avec la [Mission](./mission.md)
++3. Consultez la [Feuille de route](../specifications/roadmap.md) pour les types de produits et les travaux à court terme
++4. Parcourez les [Concurrents](/docs/competitors) et les notes matérielles sous Développement / Spécifications
++
++Préférez l'ukrainien ou le français ? Utilisez le sélecteur de langue dans la barre de navigation (`English` / `Українська` / `Français`).
+diff --git a/i18n/fr/docusaurus-plugin-content-docs/current/getting-started/mission.md b/i18n/fr/docusaurus-plugin-content-docs/current/getting-started/mission.md
+new file mode 100644
+index 0000000..3dedf3c
+--- /dev/null
++++ b/i18n/fr/docusaurus-plugin-content-docs/current/getting-started/mission.md
+@@ -0,0 +1,40 @@
++---
++slug: /getting-started/mission
++title: Mission
++sidebar_label: Mission
++sidebar_position: 3
++---
++
++# Mission
++
++## Pourquoi nous construisons ceci
++
++Nous ne construisons pas AssemBLYA pour maximiser le profit.
++
++Nous le construisons parce qu'un meilleur équipement sauve des vies, améliore l'efficacité sur le champ de bataille et aide l'Ukraine à défendre son territoire.
++
++AssemBLYA est un projet d'ingénierie dirigé par des vétérans, créé par des professionnels de différents domaines — logiciel, électronique, génie mécanique, fabrication et opérations sur le terrain.
++
++Notre objectif est simple : construire la meilleure plateforme modulaire de livraison de charges utiles tout en réduisant continuellement son coût.
++
++Chaque nouvelle version devrait être :
++
++- plus simple
++- plus fiable
++- plus facile à fabriquer
++- plus facile à réparer
++- significativement plus abordable
++
++## Philosophie
++
++Une bonne ingénierie ne devrait pas être chère.
++
++Au lieu de maximiser la marge, nous investissons dans :
++
++- le passage à l'échelle de la production
++- les tests
++- la recherche et le développement
++- de nouveaux systèmes de charges utiles
++- les améliorations de fabrication
++
++Les profits supplémentaires sont réinvestis pour rendre la prochaine génération encore meilleure.
+diff --git a/i18n/fr/docusaurus-plugin-content-docs/current/getting-started/overview.md b/i18n/fr/docusaurus-plugin-content-docs/current/getting-started/overview.md
+new file mode 100644
+index 0000000..294455b
+--- /dev/null
++++ b/i18n/fr/docusaurus-plugin-content-docs/current/getting-started/overview.md
+@@ -0,0 +1,44 @@
++---
++slug: /getting-started/overview
++title: Systèmes de largage AssemBLYA
++sidebar_label: Aperçu
++sidebar_position: 2
++---
++
++# AssemBLYA
++
++Projet d'ingénierie dirigé par des vétérans construisant une **plateforme modulaire de livraison de charges utiles** qui devient plus simple, plus fiable et plus abordable à chaque génération.
++
++:::tip Commencez ici
++
++- [Pourquoi nous construisons ceci](./mission.md)
++- [Feuille de route et gamme de produits](../specifications/roadmap.md)
++- Changez de langue dans la barre de navigation pour Українська ou Français
++  :::
++
++## En un coup d'œil
++
++|              |                                                                         |
++| ------------ | ----------------------------------------------------------------------- |
++| **Objectif** | Une plateforme modulaire pour de nombreuses missions de charges utiles  |
++| **Modèle**   | Approvisionnement en vrac aux unités et partenaires — pas au détail     |
++| **Approche** | Réinvestir dans la production, les tests et la R&D plutôt que maximiser la marge |
++
++## Principes
++
++Chaque nouvelle version devrait être :
++
++- plus simple
++- plus fiable
++- plus facile à fabriquer et à réparer
++- significativement plus abordable
++
++## Explorer la documentation
++
++| Section                                                           | Ce que vous trouverez                            |
++| ----------------------------------------------------------------- | ------------------------------------------------ |
++| [Mission](./mission.md)                                           | Pourquoi AssemBLYA existe et comment nous travaillons |
++| [Feuille de route](../specifications/roadmap.md)                  | Types de largage, travaux à court terme, liens de référence |
++| [Concurrents](../development/competitors/steel-hornets/readme.md) | Systèmes de terrain que nous étudions            |
++| [Modèles 3D](../specifications/3d/readme.md)                      | Pièces et références d'impression                |
++| [Commandes](../user-guide/orders/readme.md)                       | Notes sur les servos et l'approvisionnement      |
+diff --git a/i18n/fr/docusaurus-plugin-content-docs/current/specifications/roadmap.md b/i18n/fr/docusaurus-plugin-content-docs/current/specifications/roadmap.md
+new file mode 100644
+index 0000000..2e80d29
+--- /dev/null
++++ b/i18n/fr/docusaurus-plugin-content-docs/current/specifications/roadmap.md
+@@ -0,0 +1,88 @@
++---
++slug: /specifications/roadmap
++title: Feuille de route
++sidebar_label: Feuille de route
++sidebar_position: 1
++---
++
++# Feuille de route
++
++## Plan directeur
++
++![Plan AssemBLYA](/img/plan/MainPlan.jpg)
++
++![Plan d'itérations](/img/plan/ItterationsPlan.jpg)
++
++## Types de systèmes de largage
++
++Configurations de charges utiles cibles :
++
++1. Présent de 1 kg
++2. Présent de 2 kg
++3. Présent de 2,5 kg
++4. 2 petits présents (largage double simple)
++5. Largage napalm / gel chaud
++6. Largage de mines
++7. Système de type Vampire (facteur de forme plus petit)
++8. Packages d'infanterie (plusieurs tailles)
++
++Des notes associées se trouvent également sous [Système de type Vampire](./systems/vampire-style/readme.md) et les analyses de concurrents.
++
++## Blocs de construction de la plateforme
++
++- Pièces imprimées en 3D — voir [Modèles 3D](./3d/readme.md)
++- Système de largage sous le ventre du drone
++- Capteurs, câbles et activateurs
++- Un servo par présent lorsque c'est pratique
++
++## Objectifs de coût et d'échelle
++
++| Catégorie                  | Objectif / Exigence                                           |
++| -------------------------- | ------------------------------------------------------------- |
++| **Objectif principal**     | Adapter des idées éprouvées pour réduire le coût unitaire.   |
++| **Échelle de production**  | Viser une capacité de production de **10×**, **30×** et **50×**. |
++| **Propriété du système**   | Développer et posséder un système de largage à double charge. |
++| **Styles de cage de largage** | Explorer les cages de type Butterfly et IQOS.              |
++| **Variations de charges**  | Prendre en charge des présents de poids et dimensions différents. |
++
++## Électronique (notes de travail)
++
++| Carte                   | Coût approx. |
++| ----------------------- | ------------ |
++| Clone Arduino Nano      | ~80 UAH      |
++| Clone Arduino Micro     | ~230 UAH     |
++
++Notes d'approvisionnement des servos : [Commandes](../user-guide/orders/readme.md).
++
++## Travaux à court terme
++
++- Préparer les images et la documentation
++- Peser et dimensionner les charges utiles
++- Sourcer les servos
++- Discussions de partenariat avec d'autres unités
++- Itérations de modélisation 3D
++- Démonter les systèmes concurrents pour référence
++- Imprimer les pièces et effectuer des tests sur banc
++
++## Travaux à court terme (détail)
++
++| Flux de travail                    | Activités                                                                                                                     |
++| ---------------------------------- | ----------------------------------------------------------------------------------------------------------------------------- |
++| **Images et documentation**        | Préparer les images produits, la documentation technique et les matériaux de référence.                                       |
++| **Caractérisation des charges**    | Peser les charges utiles et évaluer leurs dimensions, équilibre et scalabilité.                                              |
++| **Composants d'actionnement**      | Sourcer des servos adaptés et évaluer leurs performances, disponibilité et exigences d'intégration.                           |
++| **Collaboration inter-unités**     | Mener des discussions avec d'autres unités pour identifier des opportunités de partenariat, des exigences partagées et des dépendances techniques. |
++| **Modélisation 3D**                | Développer et itérer les modèles 3D en fonction des résultats de tests, des vérifications d'ajustement et des retours de conception. |
++| **Benchmark concurrentiel**        | Démonter les systèmes concurrents pour référence, avec une attention appropriée à la sécurité et aux considérations légales. |
++| **Prototypage et tests**           | Imprimer des pièces prototypes et effectuer des tests sur banc pour évaluer l'ajustement, la fonction, la durabilité et la répétabilité. |
++
++## Liens de référence
++
++Références concurrentielles / marché :
++
++- [Nayavu — montage](https://nayavu.com.ua/ua/p2711893576-kreplenie-dlya-sbrosa.html)
++- [Nayavu — Soul 1,5 kg](https://nayavu.com.ua/ua/p2711292205-sbros-15kg-soul.html)
++- [Nayavu — Soul Eater](https://nayavu.com.ua/ua/p2711870195-sbros-soul-eater.html)
++- [Steel Hornets DS2](https://steelhornets.com.ua/skyd-fpv-ds2/)
++
++Notes photos complètes des concurrents : [Concurrents](../development/competitors/steel-hornets/readme.md).
+diff --git a/i18n/fr/docusaurus-theme-classic/footer.json b/i18n/fr/docusaurus-theme-classic/footer.json
+new file mode 100644
+index 0000000..515dad5
+--- /dev/null
++++ b/i18n/fr/docusaurus-theme-classic/footer.json
+@@ -0,0 +1,50 @@
++{
++  "link.title.Docs": {
++    "message": "Docs",
++    "description": "The title of the footer links column with title=Docs in the footer"
++  },
++  "link.title.Community": {
++    "message": "Communauté",
++    "description": "The title of the footer links column with title=Community in the footer"
++  },
++  "link.title.Social": {
++    "message": "Réseaux sociaux",
++    "description": "The title of the footer links column with title=Social in the footer"
++  },
++  "link.item.label.Getting Started": {
++    "message": "Pour commencer",
++    "description": "The label of footer link with label=Getting Started linking to /docs/getting-started"
++  },
++  "link.item.label.Roadmap": {
++    "message": "Feuille de route",
++    "description": "The label of footer link with label=Roadmap linking to /docs/specifications/roadmap"
++  },
++  "link.item.label.Competitors": {
++    "message": "Concurrents",
++    "description": "The label of footer link with label=Competitors linking to /docs/competitors"
++  },
++  "link.item.label.Houdini": {
++    "message": "Houdini",
++    "description": "The label of footer link with label=Houdini linking to /docs/specifications/systems/houdini"
++  },
++  "link.item.label.Pricing": {
++    "message": "Tarifs",
++    "description": "The label of footer link with label=Pricing linking to /pricing"
++  },
++  "link.item.label.FAQ": {
++    "message": "FAQ",
++    "description": "The label of footer link with label=FAQ linking to /faq"
++  },
++  "link.item.label.Timeline": {
++    "message": "Chronologie",
++    "description": "The label of footer link with label=Timeline linking to /timeline"
++  },
++  "link.item.label.About": {
++    "message": "À propos",
++    "description": "The label of footer link with label=About linking to /about"
++  },
++  "copyright": {
++    "message": "Copyright © 2026 AssemBLYA. Built with Docusaurus.",
++    "description": "The footer copyright"
++  }
++}
+\ No newline at end of file
+diff --git a/i18n/fr/docusaurus-theme-classic/navbar.json b/i18n/fr/docusaurus-theme-classic/navbar.json
+new file mode 100644
+index 0000000..b0b2abb
+--- /dev/null
++++ b/i18n/fr/docusaurus-theme-classic/navbar.json
+@@ -0,0 +1,74 @@
++{
++  "title": {
++    "message": "AssemBLYA",
++    "description": "The title in the navbar"
++  },
++  "logo.alt": {
++    "message": "AssemBLYA Logo",
++    "description": "The alt text of navbar logo"
++  },
++  "item.label.Docs": {
++    "message": "Docs",
++    "description": "Navbar item with label Docs"
++  },
++  "item.label.Getting Started": {
++    "message": "Pour commencer",
++    "description": "Navbar item with label Getting Started"
++  },
++  "item.label.Roadmap": {
++    "message": "Feuille de route",
++    "description": "Navbar item with label Roadmap"
++  },
++  "item.label.Competitors": {
++    "message": "Concurrents",
++    "description": "Navbar item with label Competitors"
++  },
++  "item.label.Houdini": {
++    "message": "Houdini",
++    "description": "Navbar item with label Houdini"
++  },
++  "item.label.Pricing": {
++    "message": "Tarifs",
++    "description": "Navbar item with label Pricing"
++  },
++  "item.label.FAQ": {
++    "message": "FAQ",
++    "description": "Navbar item with label FAQ"
++  },
++  "item.label.Timeline": {
++    "message": "Chronologie",
++    "description": "Navbar item with label Timeline"
++  },
++  "item.label.About": {
++    "message": "À propos",
++    "description": "Navbar item with label About"
++  },
++  "item.label.GitHub": {
++    "message": "GitHub",
++    "description": "Navbar item with label GitHub"
++  },
++  "item.label.Instagram": {
++    "message": "Instagram",
++    "description": "Navbar item with label Instagram"
++  },
++  "item.label.Facebook": {
++    "message": "Facebook",
++    "description": "Navbar item with label Facebook"
++  },
++  "item.label.LinkedIn": {
++    "message": "LinkedIn",
++    "description": "Navbar item with label LinkedIn"
++  },
++  "item.label.TikTok": {
++    "message": "TikTok",
++    "description": "Navbar item with label TikTok"
++  },
++  "item.label.Support": {
++    "message": "Support",
++    "description": "Navbar item with label Support"
++  },
++  "item.label.Email": {
++    "message": "Email",
++    "description": "Navbar item with label Email"
++  }
++}
+\ No newline at end of file
+diff --git a/package.json b/package.json
+index 4806ccc..40c7e2a 100644
+--- a/package.json
++++ b/package.json
+@@ -22,7 +22,8 @@
+     "ci": "npm run build",
+     "docs:uk": "npm start -- --locale uk",
+     "generate:docs-index": "node ./scripts/generate-docs-index.mjs",
+-    "check:build-images": "node scripts/check-build-images.mjs"
++    "check:build-images": "node scripts/check-build-images.mjs",
++    "docs:fr": "npm start -- --locale fr"
+   },
+   "dependencies": {
+     "@docusaurus/core": "^3.10.2",
+@@ -63,4 +64,4 @@
+   "engines": {
+     "node": ">=26.13.1"
+   }
+-}
++}
+\ No newline at end of file
+diff --git a/src/data/faq.fr.json b/src/data/faq.fr.json
+new file mode 100644
+index 0000000..adf1e8f
+--- /dev/null
++++ b/src/data/faq.fr.json
+@@ -0,0 +1,52 @@
++[
++  {
++    "id": "faq-1",
++    "question": "Lorem ipsum dolor sit amet, consectetur adipiscing elit?",
++    "answer": "Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat."
++  },
++  {
++    "id": "faq-2",
++    "question": "Ut enim ad minim veniam, quis nostrud exercitation?",
++    "answer": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident."
++  },
++  {
++    "id": "faq-3",
++    "question": "Duis aute irure dolor in reprehenderit in voluptate?",
++    "answer": "Sunt in culpa qui officia deserunt mollit anim id est laborum. Curabitur pretium tincidunt lacus. Nulla gravida orci a odio."
++  },
++  {
++    "id": "faq-4",
++    "question": "Excepteur sint occaecat cupidatat non proident?",
++    "answer": "Nullam varius, turpis et commodo pharetra, est eros bibendum elit, nec luctus magna felis sollicitudin mauris. Integer in mauris eu nibh euismod gravida."
++  },
++  {
++    "id": "faq-5",
++    "question": "Curabitur pretium tincidunt lacus nulla gravida?",
++    "answer": "Donec porta diam eu massa. Quisque diam lorem, interdum vitae, dapibus ac, scelerisque vitae, pede. Donec eget tellus non erat lacinia fermentum."
++  },
++  {
++    "id": "faq-6",
++    "question": "Integer in mauris eu nibh euismod gravida?",
++    "answer": "Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; In ac dui quis mi consectetuer lacinia. Nam pretium turpis et arcu."
++  },
++  {
++    "id": "faq-7",
++    "question": "Vestibulum ante ipsum primis in faucibus orci?",
++    "answer": "Duis arcu tortor, suscipit eget, imperdiet nec, imperdiet iaculis, ipsum. Sed aliquam ultrices mauris. Integer ante arcu, accumsan a, consectetuer eget, posuere ut, mauris."
++  },
++  {
++    "id": "faq-8",
++    "question": "Nam pretium turpis et arcu duis arcu tortor?",
++    "answer": "Praesent adipiscing. Phasellus ullamcorper ipsum rutrum nunc. Nunc nonummy metus. Vestibulum volutpat pretium libero. Cras id dui."
++  },
++  {
++    "id": "faq-9",
++    "question": "Phasellus ullamcorper ipsum rutrum nunc nonummy?",
++    "answer": "Aenean ut eros et nisl sagittis vestibulum. Nullam nulla eros, ultricies sit amet, nonummy id, imperdiet feugiat, pede. Sed lectus. Donec mollis hendrerit risus."
++  },
++  {
++    "id": "faq-10",
++    "question": "Aenean ut eros et nisl sagittis vestibulum?",
++    "answer": "Phasellus nec sem in justo pellentesque facilisis. Etiam imperdiet imperdiet orci. Nunc nec neque. Phasellus leo dolor, tempus non, auctor et, hendrerit quis, nisi."
++  }
++]
+diff --git a/src/data/team.fr.json b/src/data/team.fr.json
+new file mode 100644
+index 0000000..fd984a4
+--- /dev/null
++++ b/src/data/team.fr.json
+@@ -0,0 +1,79 @@
++[
++  {
++    "id": "member-1",
++    "name": "Git",
++    "role": "Firestarter",
++    "initials": "AT",
++    "image": "img/about-us/Git.jpg"
++  },
++  {
++    "id": "member-2",
++    "name": "Lost Gravity",
++    "role": "Crazy Social Media",
++    "initials": "OL",
++    "image": "img/about-us/OL.jpg"
++  },
++  {
++    "id": "member-3",
++    "name": "Mr.Owl",
++    "role": "Engineering and Sales",
++    "initials": "N3",
++    "image": "img/about-us/OWL.jpg"
++  },
++  {
++    "id": "member-4",
++    "name": "Vit",
++    "role": "3D design, Adviser",
++    "initials": "N4",
++    "image": "img/about-us/archer.png"
++  },
++  {
++    "id": "member-5",
++    "name": "Vita",
++    "role": "Supply, Logistics, Communication",
++    "initials": "N5",
++    "image": "img/about-us/girl2.png"
++  },
++  {
++    "id": "member-6",
++    "name": "Oksana",
++    "role": "Finances",
++    "initials": "OT",
++    "image": "img/about-us/girl3.png"
++  },
++  {
++    "id": "member-7",
++    "name": "Mr.Physicist",
++    "role": "Firmware & electronics",
++    "initials": "N7",
++    "image": "img/about-us/physicist.png"
++  },
++  {
++    "id": "member-8",
++    "name": "T",
++    "role": "Partnerships in Europe",
++    "initials": "T",
++    "image": "img/about-us/plague-doc1.png"
++  },
++  {
++    "id": "member-9",
++    "name": "Vad",
++    "role": "Operations",
++    "initials": "N9",
++    "image": "img/about-us/rogach.png"
++  },
++  {
++    "id": "member-10",
++    "name": "Lighthouse",
++    "role": "Operations",
++    "initials": "N10",
++    "image": "img/about-us/trident.png"
++  },
++  {
++    "id": "member-11",
++    "name": "Name",
++    "role": "Operations",
++    "initials": "N10",
++    "image": "img/about-us/reaper-girl.png"
++  }
++]
+diff --git a/src/data/timeline.fr.json b/src/data/timeline.fr.json
+new file mode 100644
+index 0000000..6e2d27e
+--- /dev/null
++++ b/src/data/timeline.fr.json
+@@ -0,0 +1,77 @@
++[
++  {
++    "year": "2024",
++    "items": [
++      {
++        "id": "2024-1",
++        "title": "April 2024 — Bomber Operations Begin",
++        "body": "Our first bomber operations get underway."
++      },
++      {
++        "id": "2024-2",
++        "title": "May 2024 — Solo Bomber Operations",
++        "body": "10–15 flights per night, delivering “presents” to the enemy."
++      }
++    ]
++  },
++  {
++    "year": "2024 - Vampire",
++    "items": [
++      {
++        "id": "2024-3",
++        "title": "July 2024 — The Vampire Arrives",
++        "body": "The Vampire team begins operations, bringing a whole new scale of “presents.”"
++      },
++      {
++        "id": "2024-3",
++        "title": "July 2024 — The Vampire Arrives",
++        "body": "The Vampire team begins operations, bringing a whole new scale of “presents.”"
++      },
++      {
++        "id": "2024-4",
++        "title": "November 2024 — Operations Continue",
++        "body": "Regular drops continue and the complexity of missions keeps growing."
++      }
++    ]
++  },
++  {
++    "year": "2025",
++    "items": [
++      {
++        "id": "2025-2",
++        "title": "January–April 2025 — Team Expansion",
++        "body": "The Vampire team expands, taking on increasingly complex tasks and missions."
++      },
++      {
++        "id": "2025-3",
++        "title": "June 2025 — Rebuilding After Loss",
++        "body": "The Vampire team is destroyed. The future Assemblya team begins rebuilding and repairing what remains."
++      },
++      {
++        "id": "2025-4",
++        "title": "August 2025 — A Separate Bomber Unit",
++        "body": "A dedicated bomber unit is established. Git takes responsibility for leading the entire unit."
++      }
++    ]
++  },
++  {
++    "year": "2026",
++    "items": [
++      {
++        "id": "2026-1",
++        "title": "February 2026 — Second Team Established",
++        "body": "A second team is created, fully trained, and receives its certifications."
++      },
++      {
++        "id": "2026-2",
++        "title": "May 2026 — Bumblebee FPV dropper Joins the Unit",
++        "body": "The Bumblebee team joins our unit. The idea behind Assemblya finally takes shape."
++      },
++      {
++        "id": "2026-3",
++        "title": "Summer 2026 — The Work Continues",
++        "body": "Operations continue. We keep delivering a warm welcome to our enemy."
++      }
++    ]
++  }
++]
+diff --git a/src/pages/about.tsx b/src/pages/about.tsx
+index 9a81d28..6bb5141 100644
+--- a/src/pages/about.tsx
++++ b/src/pages/about.tsx
+@@ -5,6 +5,7 @@ import Layout from '@theme/Layout';
+ 
+ import teamEn from '../data/team.en.json';
+ import teamUk from '../data/team.uk.json';
++import teamFr from '../data/team.fr.json';
+ 
+ import styles from './about.module.css';
+ import type { JSX } from 'react';
+@@ -42,7 +43,7 @@ function MemberPortrait({ member }: { member: TeamMember }): JSX.Element {
+ 
+ function About(): JSX.Element {
+   const { i18n } = useDocusaurusContext();
+-  const members: TeamMember[] = i18n.currentLocale === 'uk' ? teamUk : teamEn;
++  const members: TeamMember[] = i18n.currentLocale === 'uk' ? teamUk : i18n.currentLocale === 'fr' ? teamFr : teamEn;
+ 
+   return (
+     <Layout
+diff --git a/src/pages/faq.tsx b/src/pages/faq.tsx
+index 9903c4e..7b35f49 100644
+--- a/src/pages/faq.tsx
++++ b/src/pages/faq.tsx
+@@ -5,6 +5,7 @@ import { useState } from 'react';
+ 
+ import faqEn from '../data/faq.en.json';
+ import faqUk from '../data/faq.uk.json';
++import faqFr from '../data/faq.fr.json';
+ 
+ import styles from './faq.module.css';
+ import type { JSX } from 'react';
+@@ -17,7 +18,7 @@ type FaqItem = {
+ 
+ function Faq(): JSX.Element {
+   const { i18n } = useDocusaurusContext();
+-  const items: FaqItem[] = i18n.currentLocale === 'uk' ? faqUk : faqEn;
++  const items: FaqItem[] = i18n.currentLocale === 'uk' ? faqUk : i18n.currentLocale === 'fr' ? faqFr : faqEn;
+   const [openId, setOpenId] = useState<string | null>(items[0]?.id ?? null);
+ 
+   return (
+diff --git a/src/pages/index.tsx b/src/pages/index.tsx
+index f3b679c..86dbf3d 100644
+--- a/src/pages/index.tsx
++++ b/src/pages/index.tsx
+@@ -361,9 +361,6 @@ function Home(): JSX.Element {
+             <Link className={styles.ctaPrimary} to="/docs/getting-started">
+               <Translate id="home.closing.cta.start">Getting started</Translate>
+             </Link>
+-            <Link className={styles.ctaSecondary} to={ukGettingStarted}>
+-              <Translate id="home.closing.cta.uk">Українською</Translate>
+-            </Link>
+           </div>
+         </section>
+       </main>
+diff --git a/src/pages/timeline.tsx b/src/pages/timeline.tsx
+index 4496d51..b35c2aa 100644
+--- a/src/pages/timeline.tsx
++++ b/src/pages/timeline.tsx
+@@ -4,6 +4,7 @@ import Layout from '@theme/Layout';
+ 
+ import timelineEn from '../data/timeline.en.json';
+ import timelineUk from '../data/timeline.uk.json';
++import timelineFr from '../data/timeline.fr.json';
+ 
+ import styles from './timeline.module.css';
+ import type { JSX } from 'react';
+@@ -22,7 +23,7 @@ type TimelineSection = {
+ function Timeline(): JSX.Element {
+   const { i18n } = useDocusaurusContext();
+   const sections: TimelineSection[] =
+-    i18n.currentLocale === 'uk' ? timelineUk : timelineEn;
++    i18n.currentLocale === 'uk' ? timelineUk : i18n.currentLocale === 'fr' ? timelineFr : timelineEn;
+ 
+   return (
+     <Layout
