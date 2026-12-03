@@ -5,6 +5,7 @@ import { useState } from 'react';
 
 import faqEn from '../data/faq.en.json';
 import faqUk from '../data/faq.uk.json';
+import faqFr from '../data/faq.fr.json';
 
 import styles from './faq.module.css';
 import type { JSX } from 'react';
@@ -17,7 +18,12 @@ type FaqItem = {
 
 function Faq(): JSX.Element {
   const { i18n } = useDocusaurusContext();
-  const items: FaqItem[] = i18n.currentLocale === 'uk' ? faqUk : faqEn;
+  const items: FaqItem[] =
+    i18n.currentLocale === 'uk'
+      ? faqUk
+      : i18n.currentLocale === 'fr'
+        ? faqFr
+        : faqEn;
   const [openId, setOpenId] = useState<string | null>(items[0]?.id ?? null);
 
   return (

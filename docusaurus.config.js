@@ -34,7 +34,7 @@ const config = {
 
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'uk'],
+    locales: ['en', 'uk', 'fr'],
     localeConfigs: {
       en: {
         label: 'English',
@@ -43,6 +43,10 @@ const config = {
       uk: {
         label: 'Українська',
         htmlLang: 'uk',
+      },
+      fr: {
+        label: 'Français',
+        htmlLang: 'fr',
       },
     },
   },
@@ -54,7 +58,7 @@ const config = {
       {
         hashed: true,
         // lunr language packs: English only; Ukrainian docs still index as text
-        language: ['en'],
+        language: ['en', 'fr'],
         indexDocs: true,
         indexBlog: false,
         indexPages: true,

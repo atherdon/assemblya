@@ -1,6 +1,6 @@
 # AGENTS.md — guide for AI coding agents
 
-This repository is the **LLazyEmail** fork of AssemBLYA docs (Docusaurus 3, EN + UK locales).
+This repository is the **LLazyEmail** fork of AssemBLYA docs (Docusaurus 3, EN + UK + FR locales).
 
 ## Goals
 
@@ -14,6 +14,7 @@ This repository is the **LLazyEmail** fork of AssemBLYA docs (Docusaurus 3, EN +
 npm ci
 npm start          # EN
 npm run docs:uk    # UK locale
+npm run docs:fr    # FR locale
 npm run build
 npm run typecheck
 npm run format:check

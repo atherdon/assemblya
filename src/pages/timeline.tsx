@@ -4,6 +4,7 @@ import Layout from '@theme/Layout';
 
 import timelineEn from '../data/timeline.en.json';
 import timelineUk from '../data/timeline.uk.json';
+import timelineFr from '../data/timeline.fr.json';
 
 import styles from './timeline.module.css';
 import type { JSX } from 'react';
@@ -22,7 +23,11 @@ type TimelineSection = {
 function Timeline(): JSX.Element {
   const { i18n } = useDocusaurusContext();
   const sections: TimelineSection[] =
-    i18n.currentLocale === 'uk' ? timelineUk : timelineEn;
+    i18n.currentLocale === 'uk'
+      ? timelineUk
+      : i18n.currentLocale === 'fr'
+        ? timelineFr
+        : timelineEn;
 
   return (
     <Layout
