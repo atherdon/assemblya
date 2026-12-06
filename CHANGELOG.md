@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Merged
 
+- chore(deps): update node.js to v26.14.0 [`#125`](https://github.com/atherdon/assemblya/pull/125)
 - docs(uk): point roadmap images at the local plan files [`#128`](https://github.com/atherdon/assemblya/pull/128)
 - feat(i18n): add French locale and remove the patch file [`#127`](https://github.com/atherdon/assemblya/pull/127)
 - ci(auto-rebase): label conflicts, fail on skipped conflicts, report failing checks [`#123`](https://github.com/atherdon/assemblya/pull/123)
@@ -325,6 +326,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Update index.tsx [`ba1e056`](https://github.com/atherdon/assemblya/commit/ba1e05664dfc0c960120435e234f06dfac0a62f2)
 - Delete docs/master-plan-v1.png [`8051c99`](https://github.com/atherdon/assemblya/commit/8051c99e69fbc1515488079a06c018180076cf2e)
 - Create babel.config.js [`6d8facd`](https://github.com/atherdon/assemblya/commit/6d8facdb165c05d01b2ffaedbd2c144e6e9eac45)
+- chore(changelog): regenerate after merged pull request [`4b451f7`](https://github.com/atherdon/assemblya/commit/4b451f76c23e813772380b4cf94c88c9b12c2189)
 - chore(changelog): regenerate after merged pull request [`d22cd74`](https://github.com/atherdon/assemblya/commit/d22cd74d8acddc9bd7565db923493b6baba0d9a2)
 - chore(changelog): regenerate after merged pull request [`54d53f3`](https://github.com/atherdon/assemblya/commit/54d53f350a47ba65b41818085cb24f13e8fe9ab7)
 - chore(changelog): regenerate after merged pull request [`54fa315`](https://github.com/atherdon/assemblya/commit/54fa315df80866f119d2fe3e46b719e5dd031b9b)
