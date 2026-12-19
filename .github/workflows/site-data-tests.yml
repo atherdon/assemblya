@@ -1,0 +1,33 @@
+name: Site data tests
+
+on:
+  pull_request:
+    paths:
+      - 'src/data/**'
+      - 'src/pages/**'
+      - 'static/img/about-us/**'
+      - 'tests/**'
+      - '.github/workflows/site-data-tests.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'src/data/**'
+      - 'src/pages/**'
+      - 'static/img/about-us/**'
+      - 'tests/**'
+      - '.github/workflows/site-data-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  site-data-tests:
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-npm-check.yml@v2
+    with:
+      working-directory: .
+      cache-dependency-path: package-lock.json
+      node-version: '26'
+      job-name: Site data tests
+      # Zero-dependency tests (node:test) for src/data/*.json; see tests/README.md
+      run-command: node --test 'tests/*.test.mjs'
