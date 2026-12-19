@@ -38,3 +38,7 @@ Workflows under `.github/workflows/` call reusable workflows from `LLazyEmail/do
 - ESLint for JS/TS.
 - Markdownlint config in `.markdownlint.json`.
 - EditorConfig is present.
+
+## Root legacy artifacts (do not delete)
+
+`junk/` (~19 MB of archived uploads: HTML/landing-page templates, an email template, a Ukrainian PDF manual, and drop-release 3D models and photos), `fix-uk-roadmap-images.patch` (812 bytes, the already-applied UK roadmap image fix from PR #128), and `impart-effort-matrix1.md` (~13 KB of project-prioritization notes) are retained legacy material at the repository root. They are not part of the Docusaurus build. Do not delete, move, or edit them without explicit approval from the maintainer. See "Root legacy artifacts" in `README.md` for details.
