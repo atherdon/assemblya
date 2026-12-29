@@ -1,0 +1,20 @@
+name: Docs integrity tests
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  docs-integrity-tests:
+    uses: LLazyEmail/documentation-actions/.github/workflows/reusable-npm-check.yml@v2
+    with:
+      working-directory: .
+      cache-dependency-path: package-lock.json
+      node-version: '26'
+      job-name: Docs integrity tests
+      run-command: node --test tests/docs-integrity/docs-integrity.test.js
